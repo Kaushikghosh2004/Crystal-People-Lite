@@ -4,7 +4,7 @@
 
 ## Live Links
 
-* **Hosted App:** `[Add your Vercel / Netlify URL]`
+* **Hosted App:** `https://crystalpeople.netlify.app/`
 * **GitHub Repository:** `https://github.com/Kaushikghosh2004/Crystal-People-Lite`
 
 ---
